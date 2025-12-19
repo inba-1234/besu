@@ -1,0 +1,7 @@
+besu --data-path=data --genesis-file=../genesis.json --rpc-http-enabled --sync-min-peers=3 --rpc-http-api=ETH,NET,IBFT --host-allowlist="*" --rpc-http-cors-origins="all"
+
+besu --data-path=data --genesis-file=../genesis.json --bootnodes=enode://2095fcbaa029cdc749fbecf003587dfea1f8d183dbf8e77e8edef380da820811f6abba64880cfe692f2ef15c897c789f30bb71981f4231b936d91b0485edf2d1@127.0.0.1:30303 --p2p-port=30304 --rpc-http-enabled --sync-min-peers=3 --rpc-http-api=ETH,NET,IBFT --host-allowlist="*" --rpc-http-cors-origins="all" --rpc-http-port=8546
+besu --data-path=data --genesis-file=../genesis.json --bootnodes=enode://2095fcbaa029cdc749fbecf003587dfea1f8d183dbf8e77e8edef380da820811f6abba64880cfe692f2ef15c897c789f30bb71981f4231b936d91b0485edf2d1@127.0.0.1:30303 --p2p-port=30305 --rpc-http-enabled --sync-min-peers=3 --rpc-http-api=ETH,NET,IBFT --host-allowlist="*" --rpc-http-cors-origins="all" --rpc-http-port=8547
+besu --data-path=data --genesis-file=../genesis.json --bootnodes=enode://2095fcbaa029cdc749fbecf003587dfea1f8d183dbf8e77e8edef380da820811f6abba64880cfe692f2ef15c897c789f30bb71981f4231b936d91b0485edf2d1@127.0.0.1:30303 --p2p-port=30306 --rpc-http-enabled --sync-min-peers=3 --rpc-http-api=ETH,NET,IBFT --host-allowlist="*" --rpc-http-cors-origins="all" --rpc-http-port=8548
+
+curl -X POST http://127.0.0.1:8545 \ -H "Content-Type: application/json" \--data '{"jsonrpc":"2.0","method":"ibft_getValidatorsByBlockNumber","params":["latest"],"id":1}'
